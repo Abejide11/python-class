@@ -14,8 +14,6 @@
 
 
 
-# n  , o , p= "mango", "banana" , "orange"
+n  , o , p= "mango", "banana" , "orange"
 
-# print(n)
-# print(o)
-# print(p)
+print(n,o,p)
